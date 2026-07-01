@@ -1,0 +1,51 @@
+# User-specific files
+*.csproj.user
+*.vbproj.user
+*.dbmdl
+*.jfm
+*.pfx
+*.publishsettings
+*.suo
+*.user
+*.userosscache
+*.workereditcache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache files
+.vs/
+.vscode/
+
+# Rider files
+.idea/
+
+# Dotnet generated files
+project.lock.json
+project.assets.json
+
+# Other
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.log
+*.scc
+
+# From existing .gitignore
+.env
+.DS_Store
